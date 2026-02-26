@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">BINARY CLOCK</h1>
+        
+        <div class="clock-wrapper">
+            <!-- Hours -->
+            <div class="time-section" data-section="hours">
+                <div class="section-label">HOURS</div>
+                <div class="binary-column" data-value="8">
+                    <div class="bit" data-bit="8"></div>
+                    <span class="bit-value">8</span>
+                </div>
+                <div class="binary-column" data-value="4">
+                    <div class="bit" data-bit="4"></div>
+                    <span class="bit-value">4</span>
+                </div>
+                <div class="binary-column" data-value="2">
+                    <div class="bit" data-bit="2"></div>
+                    <span class="bit-value">2</span>
+                </div>
+                <div class="binary-column" data-value="1">
+                    <div class="bit" data-bit="1"></div>
+                    <span class="bit-value">1</span>
+                </div>
+            </div>
+
+            <div class="separator">:</div>
+
+            <!-- Minutes -->
+            <div class="time-section" data-section="minutes">
+                <div class="section-label">MINUTES</div>
+                <div class="binary-column" data-value="32">
+                    <div class="bit" data-bit="32"></div>
+                    <span class="bit-value">32</span>
+                </div>
+                <div class="binary-column" data-value="16">
+                    <div class="bit" data-bit="16"></div>
+                    <span class="bit-value">16</span>
+                </div>
+                <div class="binary-column" data-value="8">
+                    <div class="bit" data-bit="8"></div>
+                    <span class="bit-value">8</span>
+                </div>
+                <div class="binary-column" data-value="4">
+                    <div class="bit" data-bit="4"></div>
+                    <span class="bit-value">4</span>
+                </div>
+                <div class="binary-column" data-value="2">
+                    <div class="bit" data-bit="2"></div>
+                    <span class="bit-value">2</span>
+                </div>
+                <div class="binary-column" data-value="1">
+                    <div class="bit" data-bit="1"></div>
+                    <span class="bit-value">1</span>
+                </div>
+            </div>
+
+            <div class="separator">:</div>
+
+            <!-- Seconds -->
+            <div class="time-section" data-section="seconds">
+                <div class="section-label">SECONDS</div>
+                <div class="binary-column" data-value="32">
+                    <div class="bit" data-bit="32"></div>
+                    <span class="bit-value">32</span>
+                </div>
+                <div class="binary-column" data-value="16">
+                    <div class="bit" data-bit="16"></div>
+                    <span class="bit-value">16</span>
+                </div>
+                <div class="binary-column" data-value="8">
+                    <div class="bit" data-bit="8"></div>
+                    <span class="bit-value">8</span>
+                </div>
+                <div class="binary-column" data-value="4">
+                    <div class="bit" data-bit="4"></div>
+                    <span class="bit-value">4</span>
+                </div>
+                <div class="binary-column" data-value="2">
+                    <div class="bit" data-bit="2"></div>
+                    <span class="bit-value">2</span>
+                </div>
+                <div class="binary-column" data-value="1">
+                    <div class="bit" data-bit="1"></div>
+                    <span class="bit-value">1</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="regular-time">
+            <span id="regular-time">00:00:00</span>
+        </div>
+
+        <div class="controls">
+            <button id="toggle-format" class="btn">12H / 24H</button>
+            <button id="toggle-theme" class="btn">Theme</button>
+            <button id="toggle-learn" class="btn">Learn Mode</button>
+        </div>
+
+        <div class="legend">
+            <p>Hover over bits in Learn Mode to see values</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
